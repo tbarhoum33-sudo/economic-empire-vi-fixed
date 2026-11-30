@@ -84,4 +84,20 @@ document.addEventListener("DOMContentLoaded", () => {
         button.target = "_blank";
         button.rel = "noopener noreferrer";
     }
+});document.addEventListener("DOMContentLoaded", () => {
+    const button = document.getElementById("surveyButton");
+
+    if (button) {
+        button.href = "https://docs.google.com/forms/d/e/1FAIpQLSeGc7Ctd5O7H7fy2HWzUGo_-Z6IyqV6nDQQ8DMsho69OSiLNA/viewform?usp=header";
+        button.target = "_blank";
+        button.rel = "noopener noreferrer";
+    }
+});document.addEventListener("DOMContentLoaded", () => {
+    const button = document.getElementById("surveyButton");
+
+    if (button) {
+        button.href = "https://docs.google.com/forms/d/e/1FAIpQLSeGc7Ctd5O7H7fy2HWzUGo_-Z6IyqV6nDQQ8DMsho69OSiLNA/viewform?usp=header";
+        button.target = "_blank";
+        button.rel = "noopener noreferrer";
+    }
 });
