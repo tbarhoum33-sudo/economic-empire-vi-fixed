@@ -76,3 +76,12 @@
   window.gameAPI={playing,hasPhoneOpen:()=>state.phone,hasGear:id=>state.owned.has(id)};
   hud();
 })();
+document.addEventListener("DOMContentLoaded", () => {
+    const button = document.getElementById("surveyButton");
+
+    if (button) {
+        button.href = "https://docs.google.com/forms/d/1dM6bB28Fywe3pesfdjXhDnCaS6NBK77J9WXTR8zSG34/viewform";
+        button.target = "_blank";
+        button.rel = "noopener noreferrer";
+    }
+});
